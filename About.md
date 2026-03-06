@@ -1,4 +1,4 @@
- # # Labelle Dartball League — App Overview
+ # Labelle Dartball League — App Overview
 
 **Live site:** [ltvfdartball.com](https://ltvfdartball.com)
 
